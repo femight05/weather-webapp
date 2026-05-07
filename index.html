@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./dist/output.css">
+    <title>Weather App</title>
+</head>
+<body>
+    <section style="background-image: url('./assets/weather-bg.jpg');" class="relative flex flex-row justify-between bg-center h-screen max-w-full bg-cover bg-no-repeat">
+        <div class="absolute bg-black/60 inset-0"></div>
+        <!-- Left -->
+        <div class="relative text-white hidden sm:flex items-center flex-col justify-between mt-14 mb-32 pl-16">
+            <h1 class="text-xl">the.weather</h1>
+            <div class="flex gap-6 ml-10 items-center">
+                <h1 id="temp" class="text-8xl">08</h1>
+                <div class="flex flex-col gap-1">
+                 <h3 class="text-4xl tracking-wide">London</h3>
+                 <p class="tracking-wide"><span>Sunday,</span>
+                <span>6 Oct 19</span>
+                </p>
+                </div>
+            </div>
+        </div>
+        <!-- Right -->
+        <div class="h-full w-full sm:w-1/2 lg:w-1/3 bg-black/40 backdrop:blur-3xl pl-10 sm:pl-12">
+            <div class="flex flex-col gap-5">
+                <input type="text" id="location" name="locate" placeholder="Enter your location"
+                class="relative outline-none border-b-2 text-white text-xl border-white py-5 px-2 bg-transparent placeholder:text-white">
+                <div class="flex flex-col gap-4 relative">
+                    <h1 class="text-white text-2xl cursor-pointer hover:text-red-500">Lagos</h1>
+                    <h1 class="text-white text-2xl cursor-pointer hover:text-red-500">Kaduna</h1>
+                    <h1 class="text-white text-2xl cursor-pointer hover:text-red-500">Cross River</h1>
+                    <h1 class="text-white text-2xl cursor-pointer hover:text-red-500">NewYork City</h1>
+                </div>
+            </div>
+            <hr class="m-10">
+            <div class="relative flex flex-col gap-7 pr-14">
+                <h1 class="text-xl text-white">Weather Details</h1>
+                <div class="flex flex-row text-white items-center justify-between">
+                    <h3>Cloudy</h3>
+                    <strong>83%</strong>
+                </div>
+                <div class="flex flex-row text-white items-center justify-between">
+                    <h3>Humidity</h3>
+                    <strong>62%</strong>
+                </div>
+                <div class="flex flex-row text-white items-center justify-between">
+                    <h3>Wind</h3>
+                    <strong>8km/h</strong>
+                </div>
+                <div class="flex flex-row text-white items-center justify-between">
+                    <h3>Rain</h3>
+                    <strong>8mm</strong>
+                </div>
+            </div>
+            <hr class="m-5 p-0" >
+        </div>
+    </section>
+</body>
+</html>
