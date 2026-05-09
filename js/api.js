@@ -1,0 +1,1 @@
+export const myAPI = "6f05144603717e7d636ebd963856acd6"
