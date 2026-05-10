@@ -10,6 +10,6 @@ export async function getWeather(location) {
        const data = await res.json()
        return data
     } catch (error) {
-        alert(error.message)
+        console.log(error.message)
     }
 }

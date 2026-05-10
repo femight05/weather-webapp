@@ -61,6 +61,12 @@ export function getDateNum(dateName) {
         case 9:
         dateName.textContent = '9'
         break;
+        case 10:
+        dateName.textContent = '10'
+        break;
+        case 11:
+        dateName.textContent = '11'
+        break;
         default:
             dateName.textContent = 'N'
     }
