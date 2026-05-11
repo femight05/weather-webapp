@@ -47,6 +47,6 @@ try {
     location.value = " "
 
 } catch (error) {
-    alert('Something went wrong');
+    alert('Something went wrong. Please try again.');
 }
 })
