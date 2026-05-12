@@ -29,6 +29,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/yourusername/weather-app.git
+```
 
 
 ## 🎯 Learning Goals
